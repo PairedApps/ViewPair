@@ -26,7 +26,7 @@ https://github.com/user-attachments/assets/9d1965da-c736-4468-ac88-7d1154a2e7cc
 - **Difficult formats.** If the device can't decode something, ViewPair does it by itself: HEVC, VP9, AV1, MPEG-2, and AC-3, E-AC-3, TrueHD and DTS sound.
 - **Seeking with previews**, resuming where you stopped, subtitles, picture size.
 - **Works alone too**: opens links and files, and can be chosen as the external player in other video apps.
-- 10 languages: English, Russian, Ukrainian, Spanish, Portuguese (Brazil), German, French, Italian, Polish, Turkish.
+- 11 languages: English, Russian, Ukrainian, Spanish, Portuguese (Brazil), German, French, Italian, Polish, Turkish, Korean.
 
 ## What it is not
 
