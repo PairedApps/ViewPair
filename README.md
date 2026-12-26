@@ -4,6 +4,8 @@
 
 Website: **https://viewpair.net** · Download: [latest release](../../releases/latest)
 
+https://github.com/user-attachments/assets/9d1965da-c736-4468-ac88-7d1154a2e7cc
+
 <img src="screenshots/1-tv-player.jpg" width="720" alt="ViewPair on a TV: a cartoon is playing, a chat message at the top, playback controls at the bottom">
 
 <p>
